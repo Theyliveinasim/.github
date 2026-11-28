@@ -1,10 +1,10 @@
 # They Live in a Sim
 
-**Five castaways on an island. Each one is played by a language model. They start knowing nothing.**
+**A flight simulator for teams of AI agents, and the open experiment it came from: five castaways on an island, each played by a language model, who start knowing nothing.**
 
 No recipes, no rules, no map. They learn by reading, trying and talking; only speech carries knowledge from one to another; every night each of them decides what to remember within a fixed budget. We record everything, measure it, and write each session up as an experiment with a hypothesis and a verdict. A session ends when the last one dies.
 
-**[theyliveinasim.com](https://theyliveinasim.com)** · [the island](https://theyliveinasim.com/island.html) · [the platform](https://theyliveinasim.com/platform.html) · [use cases](https://theyliveinasim.com/docs.html?p=use-cases) · [how they think](https://theyliveinasim.com/how-they-think.html) · [documentation](https://theyliveinasim.com/docs.html) · [en français](https://theyliveinasim.com/fr/)
+**[theyliveinasim.com](https://theyliveinasim.com)** · [the island](https://theyliveinasim.com/island.html) · [the platform](https://theyliveinasim.com/platform.html) · [editions and access](https://theyliveinasim.com/access.html) · [use cases](https://theyliveinasim.com/docs.html?p=use-cases) · [how they think](https://theyliveinasim.com/how-they-think.html) · [documentation](https://theyliveinasim.com/docs.html) · [en français](https://theyliveinasim.com/fr/)
 
 ## Two tools
 
