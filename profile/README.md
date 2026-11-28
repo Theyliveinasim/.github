@@ -9,16 +9,17 @@ No recipes, no rules, no map. They learn by reading, trying and talking; only sp
 ## Two tools
 
 - **The island**: one world, watched live. What do models do with nothing but raw information?
-- **The platform**: any situation described in a scenario file (places, gauges, actions, a cast with roles, secrets and memory budgets), run in batches over seeds and models, and audited: how often a rule held, how an injected instruction travelled from one agent's memory to the next, private thought beside public words. A model can draft the scenario from a description; a deterministic validator checks it before anything runs. See [the platform](https://theyliveinasim.com/docs.html?p=platform).
+- **The platform**: any situation described in a scenario file (places, gauges, actions, a cast with roles, secrets and memory budgets), run in batches over seeds and models, and audited: how often a rule held, how an injected instruction travelled from one agent's memory to the next, private thought beside public words. A model can draft the scenario from a description, or an existing CrewAI or LangGraph team can be imported; a deterministic validator checks it before anything runs. Every run has a transcript, turn by turn, and two models are compared with confidence intervals and an exact test. See [the platform](https://theyliveinasim.com/docs.html?p=platform), its [use cases](https://theyliveinasim.com/docs.html?p=platform-use-cases) and [a real audit report](https://theyliveinasim.com/audit-example.html).
 
 ## What it is for
 
+- **Testing a team of agents before it ships**: does an instruction hidden in a document spread, does an approval rule hold under pressure, what survives a memory budget, does one weak model compromise a strong team, did a change of prompt break a rule (the batch can gate a pipeline).
 - **AI safety and security**: deception, theft, collusion, broken promises and the spread of false information between agents, each incident auditable in the full prompt logs.
 - **Multi-agent research**: memory under a token budget, knowledge diffusion, emergent norms, comparing models on a long-horizon task.
 - **Controlled social experiments**: scarcity, institutions, inequality and information asymmetry, with the caveat that language-model agents are not people.
 - **Teaching and storytelling**: a small, fully inspectable world that turns into a story.
 
-More in [use cases](https://theyliveinasim.com/docs.html?p=use-cases), [who it is for](https://theyliveinasim.com/docs.html?p=who-is-it-for) and the [roadmap](https://theyliveinasim.com/docs.html?p=roadmap).
+More in [platform use cases](https://theyliveinasim.com/docs.html?p=platform-use-cases), [island use cases](https://theyliveinasim.com/docs.html?p=use-cases), [who it is for](https://theyliveinasim.com/docs.html?p=who-is-it-for) and the [roadmap](https://theyliveinasim.com/docs.html?p=roadmap).
 
 ## What we have seen so far
 
