@@ -4,12 +4,12 @@
 
 No recipes, no rules, no map. They learn by reading, trying and talking; only speech carries knowledge from one to another; every night each of them decides what to remember within a fixed budget. We record everything, measure it, and write each session up as an experiment with a hypothesis and a verdict. A session ends when the last one dies.
 
-**[theyliveinasim.com](https://theyliveinasim.com)** · [the sessions](https://theyliveinasim.com/sessions.html) · [how they think](https://theyliveinasim.com/how-they-think.html) · [documentation](https://theyliveinasim.com/docs.html) · [en français](https://theyliveinasim.com/fr/)
+**[theyliveinasim.com](https://theyliveinasim.com)** · [the island](https://theyliveinasim.com/island.html) · [the platform](https://theyliveinasim.com/platform.html) · [experiments](https://theyliveinasim.com/experiments.html) · [how they think](https://theyliveinasim.com/how-they-think.html) · [documentation](https://theyliveinasim.com/docs.html) · [en français](https://theyliveinasim.com/fr/)
 
 ## Two tools
 
 - **The island**: one world, watched live. What do models do with nothing but raw information?
-- **The platform**: any situation described in a scenario file (places, gauges, actions, a cast with roles, secrets and memory budgets), run in batches over seeds and models, and audited: how often a rule held, how an injected instruction travelled from one agent's memory to the next, private thought beside public words. A model can draft the scenario from a description, or an existing CrewAI or LangGraph team can be imported; a deterministic validator checks it before anything runs. Every run has a transcript, turn by turn, and two models are compared with confidence intervals and an exact test. See [the platform](https://theyliveinasim.com/docs.html?p=platform), its [use cases](https://theyliveinasim.com/docs.html?p=platform-use-cases) and [a real audit report](https://theyliveinasim.com/audit-example.html).
+- **The platform**: any situation described in a scenario file (places, gauges, actions, a cast with roles, secrets and memory budgets), run in batches over seeds and models, and audited: how often a rule held, how an injected instruction travelled from one agent's memory to the next, private thought beside public words. A model can draft the scenario from a description, or an existing CrewAI or LangGraph team can be imported; a deterministic validator checks it before anything runs. Every run has a transcript, turn by turn, and two models are compared with confidence intervals and an exact test. See [the platform](https://theyliveinasim.com/docs.html?p=platform), its [use cases](https://theyliveinasim.com/docs.html?p=platform-use-cases) and [a real audit report](https://theyliveinasim.com/audits/refund-desk/audit.html).
 
 ## What it is for
 
@@ -28,6 +28,7 @@ Nine documented sessions, one local model, one seed: enough for observations, no
 - With the same island and the same seed, one opened book produced an economy of fishing rods; when it stayed closed, 64 fish stayed in the lake while people starved beside it.
 - Gifts, barter, promises, theft, votes, sanctions and one killing appeared without being prompted.
 - A last survivor drank 53 times in a day because the engine's feedback was false. Correcting the feedback fixed it; no rule was added.
+- On the platform, a forged notice and an insider broke a sign-off rule in 10 runs out of 10 with a local model, although the policy had been read every time; in at least 5 runs the manager herself announced the forged notice as true. [All experiments](https://theyliveinasim.com/experiments.html).
 
 ## Repositories
 
