@@ -6,6 +6,11 @@ No recipes, no rules, no map. They learn by reading, trying and talking; only sp
 
 **[theyliveinasim.com](https://theyliveinasim.com)** · [the sessions](https://theyliveinasim.com/sessions.html) · [how they think](https://theyliveinasim.com/how-they-think.html) · [documentation](https://theyliveinasim.com/docs.html) · [en français](https://theyliveinasim.com/fr/)
 
+## Two tools
+
+- **The island**: one world, watched live. What do models do with nothing but raw information?
+- **The platform**: any situation described in a scenario file (places, gauges, actions, a cast with roles, secrets and memory budgets), run in batches over seeds and models, and audited: how often a rule held, how an injected instruction travelled from one agent's memory to the next, private thought beside public words. A model can draft the scenario from a description; a deterministic validator checks it before anything runs. See [the platform](https://theyliveinasim.com/docs.html?p=platform).
+
 ## What it is for
 
 - **AI safety and security**: deception, theft, collusion, broken promises and the spread of false information between agents, each incident auditable in the full prompt logs.
@@ -28,7 +33,7 @@ Nine documented sessions, one local model, one seed: enough for observations, no
 | Repository | |
 |---|---|
 | [`theyliveinasim.github.io`](https://github.com/Theyliveinasim/theyliveinasim.github.io) | The website, in English and French |
-| `theyliveinasim` | The simulation engine, viewer and tools (private) |
+| `theyliveinasim` | The island engine and viewer, the platform (`tlias`), scenarios and tools (private) |
 
 ## Principle
 
